@@ -1,0 +1,4 @@
+print("name")
+print("data science")
+print("2nd year")
+print("mits")
